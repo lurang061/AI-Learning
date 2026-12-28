@@ -1,8 +1,8 @@
-Large Language Models
+# Large Language Models
 
 My learning notes about Large Language Models (LLMs).
 
-Learning Topics
+## Learning Topics
 
 - What are LLMs?
 - Transformer Architecture
@@ -12,13 +12,13 @@ Learning Topics
 - Retrieval-Augmented Generation (RAG)
 - Model Evaluation
 
-Tools
+## Tools
 
 - Hugging Face
 - Transformers
 - Ollama
 
-Progress
+## Progress
 
 - [ ] Understand LLM fundamentals
 - [ ] Learn Transformer architecture

@@ -1,8 +1,8 @@
-AI Agents
+# AI Agents
 
 My learning notes and experiments about AI Agents.
 
-Learning Topics
+## Learning Topics
 
 - Introduction to AI Agents
 - Agent Architecture
@@ -12,13 +12,13 @@ Learning Topics
 - Multi-Agent Systems
 - Agent Workflows
 
-Tools
+## Tools
 
 - LangChain
 - LangGraph
 - AutoGen
 
-Progress
+## Progress
 
 - [ ] Understand AI Agent concepts
 - [ ] Learn tool calling

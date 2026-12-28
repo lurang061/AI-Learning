@@ -1,8 +1,8 @@
-Deep Learning
+# Deep Learning
 
 My learning notes about Deep Learning and Neural Networks.
 
-Learning Topics
+## Learning Topics
 
 - Neural Networks
 - Perceptron
@@ -12,13 +12,13 @@ Learning Topics
 - Recurrent Neural Networks (RNN)
 - Transformers
 
-Tools
+## Tools
 
 - Python
 - PyTorch
 - TensorFlow
 
-Progress
+## Progress
 
 - [ ] Understand neural networks
 - [ ] Learn backpropagation

@@ -1,30 +1,29 @@
-# AI-Learning
-My personal AI learning journey, notes, resources and practical projects.
-🤖 AI-Learning
+# 🤖 AI-Learning
 
-«My personal journey into Artificial Intelligence.»
+> My personal journey into Artificial Intelligence.
 
 Welcome to my AI learning space! This repository documents my learning journey, technical notes, useful resources, and practical projects in Artificial Intelligence.
 
-👨‍💻 About Me
+## 👨‍💻 About Me
 
 - 🎓 Artificial Intelligence Student
 - 🧠 Interested in AI and Intelligent Systems
 - 💻 Learning Python and Machine Learning
 - 🚀 Exploring the world of AI technologies
 
-📚 Learning Roadmap
+## 📚 Learning Roadmap
 
-Topic| Status
-Python Programming| Learning
-AI Fundamentals| Planned
-Machine Learning| Planned
-Deep Learning| Planned
-Computer Vision| Planned
-Large Language Models| Planned
-AI Agents| Planned
+| Topic | Status |
+| --- | --- |
+| Python Programming | Learning |
+| AI Fundamentals | Planned |
+| Machine Learning | Planned |
+| Deep Learning | Planned |
+| Computer Vision | Planned |
+| Large Language Models | Planned |
+| AI Agents | Planned |
 
-🛠️ Technology Stack
+## 🛠️ Technology Stack
 
 - Python
 - NumPy
@@ -32,8 +31,9 @@ AI Agents| Planned
 - Scikit-learn
 - PyTorch
 
-📂 Repository Structure
+## 📂 Repository Structure
 
+```text
 AI-Learning/
 ├── 01-AI-Basics/
 ├── 02-Python/
@@ -44,8 +44,9 @@ AI-Learning/
 ├── 07-AI-Agents/
 ├── 08-Resources/
 └── README.md
+```
 
-🎯 My Goals
+## 🎯 My Goals
 
 - Build a solid foundation in Artificial Intelligence.
 - Explore excellent open-source AI projects.

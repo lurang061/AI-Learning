@@ -1,8 +1,8 @@
-Computer Vision
+# Computer Vision
 
 My learning notes and projects about Computer Vision.
 
-Learning Topics
+## Learning Topics
 
 - Image Processing
 - Image Classification
@@ -11,13 +11,13 @@ Learning Topics
 - Face Recognition Concepts
 - Visual Recognition
 
-Tools
+## Tools
 
 - Python
 - OpenCV
 - PyTorch
 
-Progress
+## Progress
 
 - [ ] Learn image processing
 - [ ] Practice with OpenCV

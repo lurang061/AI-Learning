@@ -1,8 +1,8 @@
-AI Basics
+# AI Basics
 
 This section contains my learning notes about Artificial Intelligence fundamentals.
 
-Learning Topics
+## Learning Topics
 
 - What is Artificial Intelligence?
 - History of AI
@@ -10,11 +10,11 @@ Learning Topics
 - Machine Learning vs Deep Learning
 - Applications of AI
 
-Learning Resources
+## Learning Resources
 
 Resources and references will be added here.
 
-Progress
+## Progress
 
 - [ ] Understand AI fundamentals
 - [ ] Learn basic AI concepts

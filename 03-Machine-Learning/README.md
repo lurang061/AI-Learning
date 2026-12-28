@@ -1,8 +1,8 @@
-Machine Learning
+# Machine Learning
 
 This section contains my notes and practical exercises about Machine Learning.
 
-Learning Topics
+## Learning Topics
 
 - Introduction to Machine Learning
 - Supervised Learning
@@ -13,14 +13,14 @@ Learning Topics
 - Model Evaluation
 - Feature Engineering
 
-Tools
+## Tools
 
 - Python
 - NumPy
 - Pandas
 - Scikit-learn
 
-Progress
+## Progress
 
 - [ ] Understand basic ML concepts
 - [ ] Learn common algorithms

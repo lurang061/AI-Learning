@@ -1,8 +1,8 @@
-Python Learning
+# Python Learning
 
 This section contains my Python programming notes and practical exercises.
 
-Learning Topics
+## Learning Topics
 
 - Python Fundamentals
 - Variables and Data Types
@@ -14,11 +14,11 @@ Learning Topics
 - Pandas
 - Matplotlib
 
-Practical Projects
+## Practical Projects
 
 Projects and coding exercises will be added here.
 
-Progress
+## Progress
 
 - [ ] Review Python fundamentals
 - [ ] Practice data structures
